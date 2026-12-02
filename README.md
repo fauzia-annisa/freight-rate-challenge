@@ -14,8 +14,11 @@ Predicts `posted_rate` for freight loads and produces the files required by the 
 3. Outputs: `validation_predictions.csv`, completed `december_chart_inputs.csv`, `scorer_results/candidate_december.png`.
 
 To run the scorer locally:
+
+```bash
 python -m pip install -r requirements.txt
 python score.py --predictions validation_predictions.csv --december-predictions data/december_chart_inputs.csv
+```
 
 ## Results (hold-out = October 2025)
 | | MAE | MAPE |
